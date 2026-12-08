@@ -51,7 +51,7 @@ export const AdminStep6Screen: React.FC<AdminStep6Props> = ({
       {/* Header Banner */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <p className="text-[11px] font-bold uppercase tracking-widest text-[#165CE6]">
-          LAB MILESTONE • VIEW 06
+          DISPATCH OPERATIONS • VIEW 06
         </p>
         <h1 className="mt-1 font-sans text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
           Step 6: Technician Mobile Queue (Staff View)
@@ -60,9 +60,9 @@ export const AdminStep6Screen: React.FC<AdminStep6Props> = ({
         <div className="mt-3.5 flex items-start gap-2.5 rounded-xl border border-blue-100 bg-[#EEF4FF] p-3.5 text-xs text-slate-700">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#165CE6]" />
           <p>
-            <span className="font-bold">Student Remark:</span> Actions taken here (Accept,
-            In-Progress, Resolved) immediately sync back to the Student Handover screen (Step 5) and
-            Grading KPIs (Step 7).
+            <span className="font-bold">Live Dispatch Sync:</span> Actions taken here (Accept,
+            In-Progress, Resolved) immediately sync back to the Customer Handover screen (Step 5)
+            and Service KPIs (Step 7).
           </p>
         </div>
       </section>
@@ -139,7 +139,7 @@ export const AdminStep6Screen: React.FC<AdminStep6Props> = ({
                 {isResolved ? 'TICKET #T-502 • RESOLVED' : 'TICKET #T-502 • URGENT'}
               </p>
               <h2 className="mt-1 font-sans text-lg font-extrabold text-slate-900">
-                {state.ticketForm.studentName}
+                {state.ticketForm.customerName}
               </h2>
               <p className="text-xs text-slate-600">
                 {state.ticketForm.location} · 1.4 km from B3 shop
@@ -147,7 +147,7 @@ export const AdminStep6Screen: React.FC<AdminStep6Props> = ({
             </div>
 
             <div className="flex flex-wrap items-center gap-1.5">
-              {state.ticketForm.examPriority && (
+              {state.ticketForm.urgentPriority && (
                 <span className="rounded-md bg-amber-100 px-2 py-1 text-[11px] font-bold text-amber-800">
                   Priority
                 </span>
@@ -334,13 +334,13 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
       {/* Header Banner */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-[#165CE6]">
-          CS101-LAB-V2.4
+          FIBERCAM-OPS-V2.4
         </p>
         <h1 className="mt-1 font-sans text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
-          Step 7: Project Analytics &amp; Grading Summary
+          Step 7: Service Analytics &amp; Operations Summary
         </h1>
         <p className="mt-1 text-xs text-slate-600 sm:text-sm">
-          Consolidated fault detection accuracy, live queue state, and CS101 rubric verification.
+          Consolidated fault detection accuracy, live queue state, and consumer support SLA summary.
         </p>
       </section>
 
@@ -367,7 +367,7 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
           <p className="mt-1 font-sans text-2xl font-extrabold tabular-nums text-slate-900">
             18 mins
           </p>
-          <p className="mt-0.5 text-[11px] text-slate-500">Dorm B benchmark</p>
+          <p className="mt-0.5 text-[11px] text-slate-500">Toul Kork benchmark</p>
         </div>
 
         <div className="rounded-2xl border border-slate-200 bg-white p-4">
@@ -423,9 +423,9 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
         </div>
 
         <div className="rounded-xl border border-blue-100 bg-[#EEF4FF] p-3.5 text-xs text-slate-700">
-          <span className="font-bold text-[#165CE6]">Lab Observation:</span> Guided self-checks
-          resolved 25% of power-cycle outages without technician dispatch, cutting campus ticket load
-          significantly.
+          <span className="font-bold text-[#165CE6]">Operations Insight:</span> Guided customer
+          self-checks resolved 25% of power-cycle outages without technician dispatch, reducing
+          field support ticket volume significantly.
         </div>
       </section>
 
@@ -451,13 +451,13 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
         </div>
       </section>
 
-      {/* CS101 Submission Checklist + Author Meta + Report Download */}
+      {/* Service Verification Checklist + Report Download */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <ClipboardList className="h-4 w-4 text-[#165CE6]" />
             <h2 className="font-sans text-base font-bold text-slate-900">
-              CS101 Submission Checklist
+              Service Readiness Checklist
             </h2>
           </div>
           <span className="rounded-md bg-emerald-100 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
@@ -491,8 +491,8 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
           <div className="text-xs text-slate-600">
-            <p className="font-bold text-slate-900">Author: Sophea Chan (2024-CS-094)</p>
-            <p>Advisor: Prof. H. Lim</p>
+            <p className="font-bold text-slate-900">Prepared by: Sophea Chan (2024-CS-094)</p>
+            <p>Operations Lead: H. Lim · FiberCam Support</p>
           </div>
 
           <button
@@ -502,7 +502,7 @@ export const AdminStep7Screen: React.FC<AdminStep7Props> = ({
           >
             <Download className="h-4 w-4" />
             <FileText className="h-4 w-4 hidden sm:inline" />
-            <span>Download Project Report (.PDF)</span>
+            <span>Download Service Report (.PDF)</span>
           </button>
         </div>
       </section>

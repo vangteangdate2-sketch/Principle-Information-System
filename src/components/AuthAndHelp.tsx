@@ -29,7 +29,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
   onNavigate,
 }) => {
   const [identifier, setIdentifier] = useState(defaultIdentifier);
-  const [password, setPassword] = useState('CampusDemo2026');
+  const [password, setPassword] = useState('CustomerDemo2026');
   const [showPassword, setShowPassword] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -68,7 +68,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
                 required
                 value={identifier}
                 onChange={(e) => setIdentifier(e.target.value)}
-                placeholder="e.g. sophea.chan@campustech.edu.kh or 012 345 678"
+                placeholder="e.g. sophea.chan@fibercam-mail.kh or 012 345 678"
                 className="w-full min-h-[44px] rounded-xl border border-slate-200 bg-[#F8FAFC] pl-10 pr-3.5 text-sm text-slate-900 focus:border-[#165CE6] focus:bg-white focus:outline-none"
               />
             </div>
@@ -128,7 +128,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
             className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-[#165CE6]/30 bg-[#EEF4FF] px-4 py-2 text-sm font-bold text-[#165CE6] hover:bg-blue-100/70 whitespace-nowrap"
           >
             <CheckCircle2 className="h-4 w-4" />
-            <span>Continue with student demo</span>
+            <span>Continue with customer demo</span>
           </button>
 
           <button
@@ -163,11 +163,11 @@ const FAQ_SECTIONS: FaqSection[] = [
     items: [
       {
         q: 'How do I sign in?',
-        a: 'Enter your registered campus email or phone number and password on the Customer Access screen. For this class prototype, choose "Continue with student demo" on the login screen to enter directly as Sophea Chan (ID: C-104).',
+        a: 'Enter your registered email or phone number and password on the Customer Access screen. For this live demo, choose "Continue with customer demo" on the login screen to enter directly as Sophea Chan (ID: C-104).',
       },
       {
         q: 'What if I forget my password?',
-        a: 'Tap "Forgot password?" on the sign-in card to trigger campus email or SMS OTP recovery. For demonstration purposes, the student demo option remains active without external SMS verification.',
+        a: 'Tap "Forgot password?" on the sign-in card to trigger email or SMS OTP recovery. For demonstration purposes, the customer demo option remains active without external SMS verification.',
       },
     ],
   },
@@ -185,7 +185,7 @@ const FAQ_SECTIONS: FaqSection[] = [
       },
       {
         q: 'My connection is still not working. What next?',
-        a: 'Run Step 3 (Diagnostic Bot & Line Test). If the automated OTDR threshold rule flags critical attenuation (e.g. -29.4 dBm at 410m–430m), generate pre-filled Ticket #T-502 for campus fiber splicing.',
+        a: 'Run Step 3 (Diagnostic Bot & Line Test). If the automated OTDR threshold rule flags critical attenuation (e.g. -29.4 dBm at 410m–430m), generate pre-filled Ticket #T-502 for local fiber splicing.',
       },
     ],
   },
@@ -195,7 +195,7 @@ const FAQ_SECTIONS: FaqSection[] = [
     items: [
       {
         q: 'How do I request a technician?',
-        a: 'From Step 3, tap "Generate Pre-Filled Ticket #T-502" to review your dorm address, auto-attached optical fault reading, and preferred campus repair window, then submit to the dispatch queue.',
+        a: 'From Step 3, tap "Generate Pre-Filled Ticket #T-502" to review your service address, auto-attached optical fault reading, and preferred repair window, then submit to the dispatch queue.',
       },
       {
         q: 'Where can I see my repair request?',
@@ -220,7 +220,7 @@ export const FaqGuideScreen: React.FC<{ onNavigate: (screen: ScreenId) => void }
           How can we help?
         </h1>
         <p className="mt-1.5 text-sm text-slate-600">
-          Quick answers for signing in, checking ONT LED faults, and tracking campus repair
+          Quick answers for signing in, checking ONT LED faults, and tracking fiber repair
           tickets.
         </p>
       </div>

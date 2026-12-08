@@ -40,38 +40,40 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
   return (
     <div className="space-y-5">
-      {/* Student Project Profile */}
+      {/* Customer Account Profile */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-widest text-[#165CE6]">
-              STUDENT PROJECT PROFILE
+              CUSTOMER ACCOUNT PROFILE
             </p>
             <h1 className="mt-1 font-sans text-xl font-extrabold tracking-tight text-slate-900">
-              Dept. of Computer Engineering
+              Consumer Fiber &amp; Wi-Fi Plan
             </h1>
           </div>
           <span className="rounded-lg border border-blue-200 bg-[#EEF4FF] px-2.5 py-1 text-xs font-bold text-[#165CE6]">
-            CS101 FINAL DEMO
+            FIBERCAM SUPPORT
           </span>
         </div>
 
         <div className="mt-4 grid grid-cols-1 gap-2.5 rounded-xl border border-slate-100 bg-[#F8FAFC] p-3.5 text-sm sm:grid-cols-3">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Student
+              Customer
             </p>
             <p className="font-bold text-slate-900">Sophea Chan</p>
           </div>
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">ID</p>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
+              Customer ID
+            </p>
             <p className="font-mono font-bold text-slate-900">C-104</p>
           </div>
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Dorm
+              Service Address
             </p>
-            <p className="font-bold text-slate-900">Bldg B, Room 204</p>
+            <p className="font-bold text-slate-900">Bldg B, Unit 204</p>
           </div>
         </div>
       </section>
@@ -87,7 +89,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <h2 className="font-sans text-base font-bold text-slate-900">
                 Fiber Optical Node #B2-GPON-09
               </h2>
-              <p className="text-xs text-slate-500">Dormitory B Distribution Switch</p>
+              <p className="text-xs text-slate-500">Toul Kork Distribution Switch</p>
             </div>
           </div>
 
@@ -99,7 +101,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
         <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-4">
-            <p className="text-xs font-semibold text-slate-500">Campus Gateway Ping</p>
+            <p className="text-xs font-semibold text-slate-500">ISP Gateway Ping</p>
             <p className="mt-1 font-sans text-2xl font-extrabold tabular-nums text-slate-900">
               {testing ? '...' : `${pingMs} ms`}
             </p>
@@ -144,11 +146,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
       </section>
 
-      {/* Quick Actions (Homework Requirements) */}
+      {/* Quick Actions (Support Tools) */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <div className="flex items-center justify-between">
           <h2 className="font-sans text-base font-bold text-slate-900">
-            Quick Actions (Homework Requirements)
+            Quick Actions (Customer Support Tools)
           </h2>
           <Activity className="h-4 w-4 text-[#165CE6]" />
         </div>
@@ -202,9 +204,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 <ClipboardCheck className="h-5 w-5" />
               </div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-slate-900">Submit Repair Ticket to Campus IT</p>
+                <p className="text-sm font-bold text-slate-900">Submit Repair Ticket to Support</p>
                 <p className="text-xs text-slate-500">
-                  Pre-fills dorm number, student ID, and live debug log
+                  Pre-fills service address, customer ID, and live debug log
                 </p>
               </div>
             </div>
@@ -213,11 +215,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
       </section>
 
-      {/* Lab Rubric Self-Check */}
+      {/* Consumer Diagnostics Self-Check */}
       <section className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6">
         <div className="flex items-center justify-between gap-2">
           <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-800">
-            LAB RUBRIC SELF-CHECK
+            SYSTEM DIAGNOSTICS CHECKLIST
           </p>
           <span className="rounded-md bg-emerald-100 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
             3/3 Passed
@@ -234,7 +236,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </li>
           <li className="flex items-center gap-2">
             <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
-            <span>Automated OTDR dispatch rule &amp; synced Campus IT ticket queue</span>
+            <span>Automated OTDR dispatch rule &amp; synced technician ticket queue</span>
           </li>
         </ul>
       </section>

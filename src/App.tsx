@@ -54,13 +54,13 @@ export default function App() {
       loginIdentifier: identifier,
     }));
     setActiveScreen('home');
-    notify('Signed in as Sophea Chan (Student Demo)');
+    notify('Signed in as Sophea Chan (Customer Demo)');
   };
 
   const handleDemoBypass = () => {
     setState((prev) => ({ ...prev, isAuthenticated: true }));
     setActiveScreen('home');
-    notify('Entered Student Demo Workspace');
+    notify('Entered Customer Demo Workspace');
   };
 
   const handleRunSpeedTest = () => {
@@ -79,7 +79,7 @@ export default function App() {
         homeRxPowerDbm: nextRx,
         uartLines: [
           `SYS_UP: ${10482 + nextCount * 14}s | OLT_REG: REGISTERED`,
-          `PING 10.20.1.1 (Campus GW): ${nextPing}.0 ms (0% loss) | Rx ${nextRx.toFixed(1)} dBm`,
+          `PING 10.20.1.1 (ISP Gateway): ${nextPing}.0 ms (0% loss) | Rx ${nextRx.toFixed(1)} dBm`,
           `[FINISH] Test completed successfully at ${stamp}`,
         ],
         extraTelemetryLogs: [
@@ -168,7 +168,7 @@ export default function App() {
       ],
     }));
     setActiveScreen('ticket-5');
-    notify('Ticket #T-502 submitted to Campus IT dispatch queue');
+    notify('Ticket #T-502 submitted to support dispatch queue');
   };
 
   const handleUpdateTicketStage = (stage: TicketPipelineStage) => {
@@ -259,7 +259,7 @@ export default function App() {
             form={state.ticketForm}
             onNavigate={setActiveScreen}
             onCallTech={() => setShowCallModal(true)}
-            onCopySuccess={() => notify('Copied temporary voucher CS101-CAMPUS-4G')}
+            onCopySuccess={() => notify('Copied temporary voucher FIBERCAM-4G-BACKUP')}
           />
         )}
 

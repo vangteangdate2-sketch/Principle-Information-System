@@ -42,7 +42,7 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
             FiberCam Diagnostic Tool v1.0 · Ticket #T-502
           </p>
           <span className="rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-slate-600">
-            Milestone 4
+            Stage 4
           </span>
         </div>
         <h1 className="mt-1.5 font-sans text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
@@ -52,7 +52,7 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
         <div className="mt-3.5 flex items-start gap-2.5 rounded-xl border border-blue-100 bg-[#EEF4FF] p-3.5 text-xs text-slate-700">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#165CE6]" />
           <p>
-            Student ID, dorm location, and OTDR telemetry (-29.4 dBm / Fault 410m-430m) are
+            Customer ID, service address, and OTDR telemetry (-29.4 dBm / Fault 410m-430m) are
             pre-filled automatically from Step 3 diagnostics.
           </p>
         </div>
@@ -65,8 +65,8 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
       >
         <div>
           <div className="flex items-center justify-between">
-            <label htmlFor="ticket-student" className="text-xs font-bold text-slate-700">
-              Student / User Name *
+            <label htmlFor="ticket-customer" className="text-xs font-bold text-slate-700">
+              Customer / Subscriber Name *
             </label>
             <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700">
               <ShieldCheck className="h-3.5 w-3.5" />
@@ -74,11 +74,11 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
             </span>
           </div>
           <input
-            id="ticket-student"
+            id="ticket-customer"
             type="text"
             required
-            value={form.studentName}
-            onChange={(e) => onUpdateForm({ studentName: e.target.value })}
+            value={form.customerName}
+            onChange={(e) => onUpdateForm({ customerName: e.target.value })}
             className="mt-1.5 w-full min-h-[44px] rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 text-sm font-medium text-slate-900 focus:border-[#165CE6] focus:bg-white focus:outline-none"
           />
         </div>
@@ -167,12 +167,12 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
           <div className="flex items-center gap-2.5">
             <input
               type="checkbox"
-              checked={form.examPriority}
-              onChange={(e) => onUpdateForm({ examPriority: e.target.checked })}
+              checked={form.urgentPriority}
+              onChange={(e) => onUpdateForm({ urgentPriority: e.target.checked })}
               className="h-4 w-4 accent-[#165CE6]"
             />
             <span className="text-xs font-bold text-slate-900 sm:text-sm">
-              Mark as Exam Priority Ticket
+              Mark as High Priority Ticket
             </span>
           </div>
           <span className="rounded-md bg-amber-100 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-800">
@@ -189,11 +189,11 @@ export const TicketStep4Screen: React.FC<TicketStep4Props> = ({
         </button>
       </form>
 
-      {/* Demonstration Note */}
+      {/* Dispatch Sync Note */}
       <section className="rounded-2xl border border-slate-200 bg-white p-4 text-xs text-slate-600">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-bold text-slate-800">
-            Student Project Demonstration Note · Assignment: Milestone 4
+            Customer Dispatch Sync · Real-Time Triage Queue
           </span>
           <span className="font-mono text-[11px] text-slate-500">
             JSON mock: /data/tickets.json
@@ -224,7 +224,7 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
   const stageProgressMap: Record<TicketPipelineStage, { pct: number; label: string; badge: string }> =
     {
       reported: { pct: 25, label: 'Ticket Logged & Waiting Assignment', badge: '25%' },
-      assigned: { pct: 50, label: 'Assigned to Campus Telecom Staff (TECH-04)', badge: '50%' },
+      assigned: { pct: 50, label: 'Assigned to FiberCam Field Staff (TECH-04)', badge: '50%' },
       dispatched: { pct: 75, label: 'Technician En Route (Unit 04 · Street 289)', badge: '75%' },
       in_progress: { pct: 85, label: 'Fusion Splicing In Progress at Box JB-289-A', badge: '85%' },
       resolved: { pct: 100, label: 'Optical Link Restored & Verified (-18.6 dBm)', badge: '100%' },
@@ -233,7 +233,7 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
   const progress = stageProgressMap[ticketStage];
 
   const handleCopyVoucher = async () => {
-    const voucher = 'CS101-CAMPUS-4G';
+    const voucher = 'FIBERCAM-4G-BACKUP';
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(voucher);
@@ -267,7 +267,7 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
             <span>Review Step 4</span>
           </button>
           <span className="text-[11px] font-semibold text-slate-400">
-            CS101 Final Project • Detail View
+            FiberCam Support • Detail View
           </span>
         </div>
         <p className="mt-3 text-[11px] font-bold uppercase tracking-widest text-[#165CE6]">
@@ -377,7 +377,7 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
             <TechnicianPortrait className="h-14 w-14 shrink-0" />
             <div className="space-y-1 text-xs sm:text-sm">
               <p className="text-sm font-extrabold text-slate-900">
-                Vireak San <span className="font-medium text-slate-500">(Campus Telecom Staff)</span>
+                Vireak San <span className="font-medium text-slate-500">(FiberCam Field Staff)</span>
               </p>
               <p className="text-slate-600">
                 Direct Phone: <span className="font-mono font-bold text-slate-900">012-890-234</span>
@@ -424,10 +424,10 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
               <span>Temporary Workaround Provision</span>
             </div>
             <p className="text-xs text-[#6E3B20]">
-              Active while campus fiber splice is underway for your exam prep:
+              Active while local fiber splice is underway so you stay connected:
             </p>
             <p className="pt-1 font-mono text-sm font-extrabold text-[#3E1D0C] sm:text-base">
-              TEMPORARY HOTSPOT VOUCHER: CS101-CAMPUS-4G
+              TEMPORARY HOTSPOT VOUCHER: FIBERCAM-4G-BACKUP
             </p>
           </div>
 
@@ -459,12 +459,12 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
         <PhnomPenhIncidentMap variant="handover" />
       </section>
 
-      {/* Developer Note + Footer Actions */}
+      {/* Sync Note + Footer Actions */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 space-y-4">
         <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5 text-xs text-slate-600">
-          <span className="font-bold text-slate-800">Developer Note (CS101 Final Report):</span>{' '}
-          Ticket status here synchronizes directly with Technician Mobile Queue (Step 6) and Grading
-          Summary KPIs (Step 7).
+          <span className="font-bold text-slate-800">Handover Sync Note:</span>{' '}
+          Ticket status here synchronizes directly with Technician Mobile Queue (Step 6) and
+          Service Analytics KPIs (Step 7).
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -483,7 +483,7 @@ export const TicketStep5Screen: React.FC<TicketStep5Props> = ({
             className="flex min-h-[44px] items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700 whitespace-nowrap"
           >
             <CheckCircle2 className="h-4 w-4" />
-            <span>Finish Project Demo (Tech View)</span>
+            <span>Open Technician Queue (Staff View)</span>
           </button>
         </div>
       </section>

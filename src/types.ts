@@ -14,12 +14,12 @@ export type PrimaryTab = 'home' | 'troubleshoot' | 'ticket' | 'admin';
 export type TicketPipelineStage = 'reported' | 'assigned' | 'dispatched' | 'in_progress' | 'resolved';
 
 export interface TicketBookingForm {
-  studentName: string;
+  customerName: string;
   location: string;
   faultType: string;
   repairWindow: string;
   notes: string;
-  examPriority: boolean;
+  urgentPriority: boolean;
 }
 
 export interface DiagnosticChatMessage {
@@ -37,7 +37,7 @@ export interface QueueTicketItem {
   summary: string;
   priority: 'urgent' | 'normal';
   status: 'in_queue' | 'dispatched' | 'in_progress' | 'resolved';
-  studentName?: string;
+  customerName?: string;
   distance?: string;
   tools?: string[];
   logSnippet: string[];

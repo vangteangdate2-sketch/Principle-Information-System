@@ -73,7 +73,8 @@ export const TroubleshootStep2Screen: React.FC<TroubleshootStep2Props> = ({
           Step 2: Router LED &amp; Cable Guide (Self-Check)
         </h1>
         <p className="mt-1 text-xs text-slate-600 sm:text-sm">
-          Inspect physical optical ports on your dorm ONT unit before escalating to line diagnostics.
+          Inspect physical optical ports on your home or office ONT unit before escalating to line
+          diagnostics.
         </p>
       </section>
 
@@ -164,7 +165,8 @@ export const TroubleshootStep2Screen: React.FC<TroubleshootStep2Props> = ({
                 Check 2: Check Cable Bend
               </h3>
               <p className="text-xs text-slate-600 sm:text-sm">
-                Inspect behind your dorm desk for tight kinks, chair leg pinches, or door crushes.
+                Inspect behind your desk or router shelf for tight kinks, chair leg pinches, or
+                door crushes.
               </p>
             </div>
             <label className="flex min-h-[40px] shrink-0 cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 text-xs font-bold text-slate-700 hover:bg-slate-100">
@@ -209,7 +211,7 @@ export const TroubleshootStep2Screen: React.FC<TroubleshootStep2Props> = ({
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="font-mono text-[11px] font-bold text-[#165CE6]">
-                  Student Utility: power_cycle_timer.js
+                  Customer Utility: power_cycle_timer.js
                 </p>
                 <div className="mt-1 flex items-center gap-2">
                   <Timer className="h-4 w-4 text-slate-500" />
@@ -281,7 +283,7 @@ export const TroubleshootStep2Screen: React.FC<TroubleshootStep2Props> = ({
             <CheckCircle2
               className={`h-4 w-4 ${verifiedCount === 3 ? 'text-emerald-600' : 'text-[#165CE6]'}`}
             />
-            <span className="tabular-nums">Checks verified: {verifiedCount}/3 · Assignment Part 2</span>
+            <span className="tabular-nums">Checks verified: {verifiedCount}/3 · Physical Triage</span>
           </div>
 
           <button
@@ -486,11 +488,11 @@ export const TroubleshootStep3Screen: React.FC<TroubleshootStep3Props> = ({
         </form>
 
         <div className="mt-4 rounded-xl border border-blue-100 bg-[#EEF4FF] p-3.5 text-xs text-slate-700">
-          <span className="font-bold text-[#165CE6]">CS101 Note:</span> Uses hardcoded regex keyword
+          <span className="font-bold text-[#165CE6]">Triage Note:</span> Uses instant regex keyword
           triggers (<span className="font-mono">LOS</span>,{' '}
           <span className="font-mono">red light</span>,{' '}
-          <span className="font-mono">slow speed</span>) paired with the simulated OTDR optical
-          threshold rule instead of an external LLM API.
+          <span className="font-mono">slow speed</span>) paired with the automated OTDR optical
+          threshold rule to route customer issues cleanly.
         </div>
       </section>
     </div>

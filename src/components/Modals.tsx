@@ -55,7 +55,7 @@ export const ForgotPasswordModal: React.FC<{
 
   return (
     <ModalWrapper
-      title="Reset Campus Access Password"
+      title="Reset Customer Access Password"
       subtitle="FIBERCAM / ACCOUNT RECOVERY"
       onClose={onClose}
     >
@@ -68,7 +68,7 @@ export const ForgotPasswordModal: React.FC<{
             </div>
             <p className="mt-1.5 text-xs leading-relaxed text-emerald-800">
               In production, a recovery OTP would be sent to <span className="font-mono">{email}</span>.
-              For your lecturer presentation, you can sign in directly with &quot;Continue with student demo&quot;.
+              In this preview, you can sign in directly with &quot;Continue with customer demo&quot;.
             </p>
           </div>
           <button
@@ -89,7 +89,7 @@ export const ForgotPasswordModal: React.FC<{
         >
           <div>
             <label className="block text-xs font-semibold text-slate-700">
-              Student Email or Linked Phone Number
+              Customer Email or Linked Phone Number
             </label>
             <input
               type="text"
@@ -122,7 +122,7 @@ export const ForgotPasswordModal: React.FC<{
 
 export const CallTechnicianModal: React.FC<{ onClose: () => void }> = ({ onClose }) => (
   <ModalWrapper
-    title="Campus Telecom Dispatch Call"
+    title="FiberCam Field Dispatch Call"
     subtitle="Simulated Voice Handover · TECH-04"
     onClose={onClose}
   >
@@ -165,7 +165,7 @@ export const QueueLogModal: React.FC<{
       <div className="rounded-xl bg-[#111827] p-3.5 font-mono text-xs leading-relaxed text-emerald-300">
         <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
           <Terminal className="h-3.5 w-3.5" />
-          Campus AP / ONT Telemetry Log
+          Customer AP / ONT Telemetry Log
         </div>
         {item.logSnippet.map((line, i) => (
           <div key={i} className="py-0.5">
@@ -191,8 +191,8 @@ export const ProfileModal: React.FC<{
   onClose: () => void;
 }> = ({ onOpenFaq, onSignOut, onResetDemo, onClose }) => (
   <ModalWrapper
-    title="Student Project Profile"
-    subtitle="CS101 FINAL DEMO · Dept. of Computer Engineering"
+    title="Customer Account Profile"
+    subtitle="FIBERCAM PORTAL · Consumer Fiber & Wi-Fi Plan"
     onClose={onClose}
   >
     <div className="space-y-4">
@@ -200,21 +200,21 @@ export const ProfileModal: React.FC<{
         <div className="grid grid-cols-2 gap-2.5">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Student Name
+              Customer Name
             </p>
             <p className="font-semibold text-slate-900">Sophea Chan</p>
           </div>
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Student ID
+              Customer ID
             </p>
             <p className="font-mono font-semibold text-slate-900">C-104</p>
           </div>
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Residence
+              Service Address
             </p>
-            <p className="font-medium text-slate-800">Dorm B, Room 204</p>
+            <p className="font-medium text-slate-800">Bldg B, Unit 204</p>
           </div>
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
@@ -271,8 +271,8 @@ export const ProjectReportModal: React.FC<{
 
   return (
     <ModalWrapper
-      title="CS101 Final Project Submission Report"
-      subtitle="FiberCam Smart Campus Fiber Support · CS101-LAB-V2.4"
+      title="FiberCam Service Operations Report"
+      subtitle="FiberCam Consumer Wi-Fi & Fiber Support · FIBERCAM-OPS-V2.4"
       onClose={onClose}
       wide
     >
@@ -281,17 +281,17 @@ export const ProjectReportModal: React.FC<{
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-[#165CE6]">
-                Submission Metadata
+                Service Summary Metadata
               </p>
               <p className="mt-0.5 text-base font-bold text-slate-900">
-                Author: Sophea Chan (2024-CS-094)
+                Prepared by: Sophea Chan (2024-CS-094)
               </p>
               <p className="text-xs text-slate-600">
-                Advisor: Prof. H. Lim · Dept. of Computer Engineering
+                Operations Lead: H. Lim · FiberCam Broadband Support
               </p>
             </div>
             <span className="rounded-lg bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">
-              4/4 Milestones Ready
+              4/4 Checks Ready
             </span>
           </div>
         </div>
@@ -329,8 +329,8 @@ export const ProjectReportModal: React.FC<{
           </p>
           <div className="mt-2 grid grid-cols-1 gap-1.5 text-xs sm:grid-cols-2">
             <div>
-              <span className="text-slate-500">Student:</span>{' '}
-              <span className="font-semibold text-slate-900">{state.ticketForm.studentName}</span>
+              <span className="text-slate-500">Customer:</span>{' '}
+              <span className="font-semibold text-slate-900">{state.ticketForm.customerName}</span>
             </div>
             <div>
               <span className="text-slate-500">Location:</span>{' '}

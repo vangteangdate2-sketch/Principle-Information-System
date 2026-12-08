@@ -45,7 +45,7 @@ export const PhnomPenhIncidentMap: React.FC<MapProps> = ({ variant = 'handover' 
         viewBox="0 0 460 190"
         className="w-full h-44 sm:h-48 block"
         role="img"
-        aria-label="Toul Kork Campus Street 289 optical fault map"
+        aria-label="Toul Kork District Street 289 optical fault map"
       >
         {/* Background campus blocks */}
         <rect width="460" height="190" fill="#EDF2F9" />
@@ -64,10 +64,10 @@ export const PhnomPenhIncidentMap: React.FC<MapProps> = ({ variant = 'handover' 
 
         {/* Road labels */}
         <text x="165" y="88" fontSize="9.5" fontWeight="600" fill="#475569" fontFamily="DM Sans, sans-serif">
-          STREET 289 · TOUL KORK CAMPUS
+          STREET 289 · TOUL KORK DISTRICT
         </text>
         <text x="26" y="48" fontSize="9" fontWeight="600" fill="#64748B" fontFamily="DM Sans, sans-serif">
-          DORM B (RM 204)
+          BLDG B (UNIT 204)
         </text>
         <text x="332" y="48" fontSize="9" fontWeight="600" fill="#64748B" fontFamily="DM Sans, sans-serif">
           {isDispatch ? 'B3 TECH SHOP' : 'OLT-TK01 NODE'}

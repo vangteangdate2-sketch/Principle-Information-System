@@ -38,12 +38,12 @@ const SCREEN_HEADER_SUBTITLE: Record<ScreenId, string> = {
   login: 'Customer access',
   faq: 'FAQ & guide',
   home: 'Overview',
-  'troubleshoot-2': 'Triage Step: 2 of 4 · Lab Module B',
-  'troubleshoot-3': 'Lab Module 3.2 · LOS Active Sever',
+  'troubleshoot-2': 'Triage Step: 2 of 4 · Router Self-Check',
+  'troubleshoot-3': 'Step 3 · Optical Diagnostics & Bot',
   'ticket-4': '1. Scan › 2. Diag › 3. Verify › 4. Book',
   'ticket-5': 'Step 5 of 5 · Final Stage Handover',
-  'admin-6': 'LAB MILESTONE • VIEW 06',
-  'admin-7': 'CS101-LAB-V2.4 · Analytics & Grading',
+  'admin-6': 'DISPATCH QUEUE • STAFF VIEW',
+  'admin-7': 'SERVICE ANALYTICS & SUMMARY',
 };
 
 export const ShellLayout: React.FC<ShellLayoutProps> = ({
@@ -83,7 +83,7 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
                   FiberCam
                 </p>
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-[#165CE6]">
-                  CS101 Presentation Flow
+                  Customer Walkthrough Flow
                 </p>
               </div>
             </div>
@@ -109,12 +109,12 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
               </span>
             </div>
             <p className="mt-0.5 text-[11px] text-slate-500">
-              Dorm B, Rm 204 · Live synced Student ↔ Tech
+              Unit 204, Bldg B · Live synced Customer ↔ Tech
             </p>
           </div>
         </div>
 
-        <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-1" aria-label="Lecturer walkthrough steps">
+        <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-1" aria-label="Customer support walkthrough steps">
           {PRESENTATION_FLOW.map((step) => {
             const isActive = step.id === activeScreen;
             return (
@@ -142,9 +142,9 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
                     <span className="truncate text-xs font-bold">{step.shortTitle}</span>
                   </div>
                   <span className="shrink-0 text-[10px] font-medium text-slate-400">
-                    {step.roleLabel === 'Student View'
-                      ? 'Student'
-                      : step.roleLabel === 'Tech & Grading View'
+                    {step.roleLabel === 'Customer View'
+                      ? 'Customer'
+                      : step.roleLabel === 'Tech & Admin View'
                         ? 'Staff'
                         : 'Help'}
                   </span>
@@ -198,7 +198,7 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
               </button>
               <div className="min-w-0">
                 <p className="truncate text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                  CS101 FINAL DEMO · Sophea Chan
+                  FIBERCAM CONSUMER PORTAL · Sophea Chan
                 </p>
                 <p className="truncate text-sm font-bold text-slate-900">
                   {SCREEN_HEADER_SUBTITLE[activeScreen]}
@@ -221,7 +221,7 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
                 type="button"
                 onClick={onOpenProfile}
                 className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
-                aria-label="Open student profile"
+                aria-label="Open customer profile"
               >
                 <User className="h-4 w-4" />
               </button>
@@ -332,7 +332,7 @@ export const ShellLayout: React.FC<ShellLayoutProps> = ({
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
-                Step 7: Analytics &amp; Grading Summary
+                Step 7: Analytics &amp; Service Summary
               </button>
             </div>
           </div>
