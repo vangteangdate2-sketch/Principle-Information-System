@@ -1,0 +1,6 @@
+{
+  "name": "FiberCam — Campus Fiber Support Prototype",
+  "description": "Interactive CS101 prototype demonstrating student fiber troubleshooting, automated OTDR triage, and technician dispatch handover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
